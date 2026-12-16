@@ -1,30 +1,128 @@
-# Gruha — Mane Mobile Helper
+<div align="center">
 
-**Your phone, made simpler.**
+# Gruha · ಗೃಹ
 
-Gruha is a multilingual, voice-first Android assistant designed to help elderly people and people with limited digital literacy use smartphones independently. Instead of navigating unfamiliar menus or typing complex instructions, users can speak naturally and receive accessible, step-by-step assistance.
+### A smartphone that listens, understands and helps.
 
-> **Development status:** Gruha is an early-stage project built on the open-source Jarvis Android assistant. The current source contains the upstream voice and phone-control engine; Gruha-specific branding, regional-language expansion, camera features, family assistance and safety modules are planned or in development. The current APK may still display the upstream name and default wake phrase.
+**What if using a smartphone was as simple as talking to someone you trust?**
 
-[![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84)](#getting-started)
-[![Language](https://img.shields.io/badge/Language-Kotlin-7F52FF)](#technology-stack)
-[![License](https://img.shields.io/badge/License-GPL--3.0-blue)](LICENSE)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-1746A2?style=for-the-badge&logo=android&logoColor=white)](#getting-started)
+[![Kotlin](https://img.shields.io/badge/Kotlin-Native-14213D?style=for-the-badge&logo=kotlin)](#technology-stack)
+[![Stage](https://img.shields.io/badge/Stage-Early%20development-E1E9F9?style=for-the-badge&labelColor=1746A2&color=E1E9F9)](#roadmap)
 
-## Visual showcase
+[Explore the experience](#meet-gruha) · [See the designs](docs/GRUHA_DESIGNS.md) · [Under the hood](#how-it-works) · [Build locally](#getting-started)
 
-### Gruha — proposed experience
+<a href="docs/GRUHA_DESIGNS.md"><img src="docs/gruha/mvp-1.jpg" width="920" alt="Explore Gruha's accessible mobile interface concepts"></a>
 
-The following design studies were made for Gruha's elderly-friendly interface. They show the intended Royal Blue & Ivory UI, including earlier VoiceFirst and Maga naming explorations. They are **design mockups**, not screenshots of the current working build.
+*An accessible, voice-first Android assistant for older adults and people with limited digital literacy.*
 
-**MVP screen flow — 14 interface concepts**
+</div>
 
-![Gruha MVP design overview](docs/gruha/mvp-1.jpg)
+---
 
-**Real-world feature scenarios — 11 interface concepts**
+## Imagine this.
 
-![Gruha real-world feature scenarios](docs/gruha/features-1.jpg)
+Your grandmother wants to send you a message. She knows exactly what she wants to say, but finding the right app, contact and button is another story.
 
-[Explore the complete, section-by-section Gruha design gallery](docs/GRUHA_DESIGNS.md).
+**Why should she have to learn the phone's language when the phone could learn hers?**
+
+Gruha aims to bridge that gap: speak naturally, let the assistant navigate, and stay in control.
+
+## Meet Gruha
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎙️ Just speak
+
+“Send a message to my daughter.”
+
+Voice-first interaction and screen control are the foundation of the experience.
+
+<a href="docs/gruha/mvp-3.jpg"><img src="docs/gruha/mvp-3.jpg" alt="Voice interaction concepts"></a>
+</td>
+<td width="50%" valign="top">
+
+### 👁️ Understand the world
+
+“Read this appointment slip aloud.”
+
+Planned camera assistance for reading, translation and everyday objects.
+
+<a href="docs/gruha/features-2.jpg"><img src="docs/gruha/features-2.jpg" alt="Camera assistance concepts"></a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🤝 Help from someone you trust
+
+“Ask my family to help me.”
+
+Planned consent-based family assistance and accessible service navigation.
+
+<a href="docs/gruha/mvp-4.jpg"><img src="docs/gruha/mvp-4.jpg" alt="Trusted help concepts"></a>
+</td>
+<td valign="top">
+
+### 🧭 Find your way
+
+“Help me get to the pharmacy.”
+
+Planned and evolving guidance for everyday digital services and travel.
+
+<a href="docs/gruha/features-5.jpg"><img src="docs/gruha/features-5.jpg" alt="Navigation concepts"></a>
+</td>
+</tr>
+</table>
+
+*The illustrations above are proposed designs, not screenshots of the current build. Select any image to inspect it.*
+
+## Explore the experience
+
+<details>
+<summary><b>01 · First time using Gruha — onboarding and language selection</b></summary>
+
+![Onboarding concepts](docs/gruha/mvp-2.jpg)
+
+</details>
+<details>
+<summary><b>02 · Everyday conversations and phone control</b></summary>
+
+![Phone control concepts](docs/gruha/features-4.jpg)
+
+</details>
+<details>
+<summary><b>03 · Communication and suspicious-message guidance</b></summary>
+
+![Communication and safety concepts](docs/gruha/features-3.jpg)
+
+</details>
+<details>
+<summary><b>04 · Accessible settings and alternative assistant designs</b></summary>
+
+![Settings](docs/gruha/mvp-5.jpg)
+![Alternative designs](docs/gruha/mvp-6.jpg)
+
+</details>
+<details>
+<summary><b>05 · All real-world feature scenarios</b></summary>
+
+![Feature scenarios](docs/gruha/features-1.jpg)
+
+</details>
+
+**[Discover all 25 interface concepts →](docs/GRUHA_DESIGNS.md)**
+
+---
+
+## From vision to reality
+
+> **Where we are today:** Gruha builds on the open-source Jarvis Android assistant. The inherited voice and phone-control engine is present in the repository. Gruha branding, regional-language expansion, camera assistance, family support and safety features are planned or in development. The APK may still show the original name and wake phrase. Target-device testing remains necessary.
+
+<details>
+<summary><b>See the existing Android foundation — original Jarvis screenshots</b></summary>
 
 ### Jarvis — existing Android foundation
 
@@ -48,32 +146,14 @@ These are the original upstream project screenshots, showing the inherited app b
   <img src="docs/images/island-expanded.png" alt="Expanded Jarvis task overlay showing a WhatsApp command and progress" width="540" />
 </p>
 
-<details>
-<summary>More upstream screenshots: onboarding and model setup</summary>
-
-<p align="center">
-  <img src="docs/images/onboarding.png" alt="Jarvis onboarding" width="220" />
-  <img src="docs/images/model-edit.png" alt="Jarvis model configuration" width="220" />
-</p>
-
-</details>
+<p align="center"><img src="docs/images/onboarding.png" width="220" alt="Onboarding"><img src="docs/images/model-edit.png" width="220" alt="Model setup"></p>
 
 Source: [judejulius/jarvis](https://github.com/judejulius/jarvis). These images document the upstream app; they do not imply that all Gruha concepts are implemented.
 
-## The problem
 
-Smartphones have become essential for communication, transportation, information and digital services, but complicated interfaces, small text, language barriers and unfamiliar workflows can make them difficult to use. Older adults and inexperienced smartphone users may have to depend on family members even for everyday tasks.
+</details>
 
-Gruha aims to reduce that dependence through voice commands, contextual screen understanding, clear guidance and consent-based assistance.
-
-## Who it is for
-
-- Elderly users who find touch navigation or small text difficult.
-- People who are new to smartphones or have limited digital literacy.
-- Users who prefer speaking in a familiar regional language.
-- Trusted family members who want to support someone remotely, with their permission.
-
-## Feature overview
+## What can Gruha do?
 
 | Feature | Experience | Status |
 | --- | --- | --- |
@@ -91,7 +171,7 @@ Gruha aims to reduce that dependence through voice commands, contextual screen u
 
 Upstream functionality is inherited from Jarvis and still needs to be tested on Gruha's target devices. Planned features describe the intended product, not completed integrations.
 
-## Example experiences
+## Try imagining these commands
 
 - **Communication:** “Help me send a message to my daughter.”
 - **App navigation:** “Open my photos and find yesterday's pictures.”
