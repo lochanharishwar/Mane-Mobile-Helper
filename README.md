@@ -10,6 +10,56 @@ Gruha is a multilingual, voice-first Android assistant designed to help elderly 
 [![Language](https://img.shields.io/badge/Language-Kotlin-7F52FF)](#technology-stack)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue)](LICENSE)
 
+## Visual showcase
+
+### Gruha — proposed experience
+
+The following design studies were made for Gruha's elderly-friendly interface. They show the intended Royal Blue & Ivory UI, including earlier VoiceFirst and Maga naming explorations. They are **design mockups**, not screenshots of the current working build.
+
+**MVP screen flow — 14 interface concepts**
+
+![Gruha MVP design overview](docs/gruha/mvp-1.jpg)
+
+**Real-world feature scenarios — 11 interface concepts**
+
+![Gruha real-world feature scenarios](docs/gruha/features-1.jpg)
+
+[Explore the complete, section-by-section Gruha design gallery](docs/GRUHA_DESIGNS.md).
+
+### Jarvis — existing Android foundation
+
+These are the original upstream project screenshots, showing the inherited app before the Gruha redesign.
+
+<p align="center">
+  <img src="docs/images/home.png" alt="Jarvis home" width="175" />
+  <img src="docs/images/models.png" alt="Jarvis models" width="175" />
+  <img src="docs/images/settings.png" alt="Jarvis settings" width="175" />
+  <img src="docs/images/downloads.png" alt="Jarvis speech-model setup" width="175" />
+</p>
+
+**Existing floating task assistant**
+
+<p align="center">
+  <img src="docs/images/island-listening.png" alt="Listening for a voice command" width="280" />
+  <img src="docs/images/island-speaking.png" alt="Responding to a voice command" width="280" />
+</p>
+
+<p align="center">
+  <img src="docs/images/island-expanded.png" alt="Expanded Jarvis task overlay showing a WhatsApp command and progress" width="540" />
+</p>
+
+<details>
+<summary>More upstream screenshots: onboarding and model setup</summary>
+
+<p align="center">
+  <img src="docs/images/onboarding.png" alt="Jarvis onboarding" width="220" />
+  <img src="docs/images/model-edit.png" alt="Jarvis model configuration" width="220" />
+</p>
+
+</details>
+
+Source: [judejulius/jarvis](https://github.com/judejulius/jarvis). These images document the upstream app; they do not imply that all Gruha concepts are implemented.
+
 ## The problem
 
 Smartphones have become essential for communication, transportation, information and digital services, but complicated interfaces, small text, language barriers and unfamiliar workflows can make them difficult to use. Older adults and inexperienced smartphone users may have to depend on family members even for everyday tasks.
